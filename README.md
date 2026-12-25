@@ -10,7 +10,7 @@
 
 ![Demostración de DUSTER RUSH](media/video/duster-rush-demo.gif)
 
-### [▶ Ver el video completo con sonido (1 min 31 s)](media/video/duster-rush-demo.mp4)
+### [▶ Ver el video completo, narrado y con música (1 min 31 s)](media/video/duster-rush-demo.mp4)
 
 > **Repositorio de demostración.** Aquí se muestra el proyecto: qué es, cómo se ve y cómo funciona.
 > No contiene el código fuente ni los instaladores.
@@ -77,6 +77,7 @@ y pueden cambiar antes del lanzamiento. La disponibilidad se anunciará cuando e
 
 - Concepto y dirección: **Arq. Roeh Félix Victoria**, CEO de **TECTÓNICASTUDIO AI**
 - Identidad gráfica, interfaz, intro y desarrollo: **TECTÓNICASTUDIO AI**
+- Narración: voz sintética (modelo Kokoro, licencia Apache 2.0)
 - País: República Dominicana
 
 Copyright © 2027 TECTÓNICASTUDIO AI. Todos los derechos reservados.
