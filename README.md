@@ -10,7 +10,7 @@
 
 ![Demostración de DUSTER RUSH](media/video/duster-rush-demo.gif)
 
-### [▶ Ver el video completo, narrado y con música (1 min 31 s)](media/video/duster-rush-demo.mp4)
+### [▶ Ver el video completo, narrado y con música (3 min 43 s)](media/video/duster-rush-demo.mp4)
 
 > **Repositorio de demostración.** Aquí se muestra el proyecto: qué es, cómo se ve y cómo funciona.
 > No contiene el código fuente ni los instaladores.
@@ -40,6 +40,10 @@ o con los de un servicio en la nube si pones tu clave.
 | ![Agentes trabajando](media/capturas/03-agentes-trabajando.jpg) **Agentes en acción:** se reparten el trabajo a la vista | ![Aplicación terminada](media/capturas/04-aplicacion-terminada.jpg) **Resultado:** la aplicación, con sus pruebas |
 | ![Automatización](media/capturas/05-automatizacion.jpg) **Automatizaciones por nodos** | ![Páginas web](media/capturas/06-paginas-web.jpg) **Editor de páginas web** |
 | ![Intros](media/capturas/07-intros.jpg) **Intros animadas** con música compuesta al momento | ![Auditoría](media/capturas/08-auditoria.jpg) **Auditoría de seguridad** de cada proyecto |
+| ![Documentos](media/capturas/09-documentos.jpg) **Documentos:** guardar, imprimir y exportar a PDF o Word | ![Memoria](media/capturas/10-memoria.jpg) **Memoria de los proyectos**, con normas, documentos, páginas y videos |
+| ![Sistemas](media/capturas/11-sistemas.jpg) **Sistemas listos para usar** | ![Facturación](media/capturas/12-facturacion.jpg) **Facturación** |
+| ![Contabilidad](media/capturas/13-contabilidad.jpg) **Contabilidad** | ![Chatbot](media/capturas/14-chatbot.jpg) **Chatbot de WhatsApp** |
+| ![Monitor](media/capturas/15-monitor.jpg) **Monitor del equipo** | |
 
 El video y las capturas muestran la interfaz real del programa en modo demostración, con datos de muestra.
 Las respuestas de los agentes están preparadas para la presentación, y su velocidad no representa la de un
@@ -50,6 +54,13 @@ equipo concreto: depende del modelo y de la computadora.
 - **Aplicaciones, juegos e interfaces** para Windows, a partir de una conversación.
 - **Páginas web** con editor visual, animaciones y publicación.
 - **Automatizaciones** dibujadas con nodos, con agentes, correo, hojas de cálculo y avisos.
+- **Sistemas listos para usar:** facturación, contabilidad, ingresos y gastos, por cobrar y por pagar, chatbot de WhatsApp por la vía oficial de Meta, y monitor del equipo.
+- **Vigilancias** de Windows: disco, memoria, servicios, errores, actualizaciones, antivirus, páginas y equipos de la red.
+- **Documentos:** cada respuesta se guarda, se imprime o se exporta a PDF y Word.
+- **Memoria de los proyectos** con normas, experiencia, documentos, imágenes, páginas y videos como referencia.
+- **Autoconfiguración** de los motores de inteligencia artificial, según el equipo.
+- **Simulación:** prueba el APK en un Android virtual y el instalador en un Windows aislado.
+- **Leyes y certificaciones:** las normas que los agentes aplican al programar.
 - **Intros** animadas para marcas, páginas y aplicaciones.
 - **Inversión:** estudia cómo funciona una aplicación para construir otra propia desde cero.
 - **Seis agentes** con oficios distintos, y los que tú crees.
@@ -70,7 +81,7 @@ equipo concreto: depende del modelo y de la computadora.
 
 ## Estado del proyecto
 
-DUSTER RUSH está en desarrollo y en pruebas internas. Las funciones mostradas corresponden a la versión 1.7.0
+DUSTER RUSH está en desarrollo y en pruebas internas. Las funciones mostradas corresponden a la versión 2.0
 y pueden cambiar antes del lanzamiento. La disponibilidad se anunciará cuando esté confirmada.
 
 ## Créditos y autoría

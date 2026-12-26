@@ -1,0 +1,135 @@
+1
+00:00:03,400 --> 00:00:05,813
+Esto es Duster Rush 2.0.
+
+2
+00:00:08,100 --> 00:00:12,408
+La primera vez creas tu registro, y verificas tu correo con un código.
+
+3
+00:00:13,133 --> 00:00:20,025
+No tienes que saber de inteligencia artificial. La autoconfiguración revisa tu equipo, y elige los motores adecuados.
+
+4
+00:00:20,333 --> 00:00:25,797
+Uno para conversar, y otro para programar. Y si usas una nube, te pide la clave y la conecta.
+
+5
+00:00:26,700 --> 00:00:32,403
+Le dices lo que necesitas, escrito o hablado. Aquí, una aplicación de inventario para una tienda.
+
+6
+00:00:33,900 --> 00:00:40,265
+Duster reparte el trabajo: el Investigador estudia los lectores de códigos, y el Arquitecto prepara los datos.
+
+7
+00:00:41,100 --> 00:00:45,351
+El Interactivo diseña la pantalla, mientras Duster programa el inventario.
+
+8
+00:00:46,700 --> 00:00:52,173
+Producción prueba el programa, el Analista lo revisa, y la aplicación queda lista, con su instalador.
+
+9
+00:00:53,500 --> 00:00:57,786
+Debajo de cada respuesta puedes guardarla, imprimirla, o exportarla.
+
+10
+00:00:58,233 --> 00:01:05,052
+En Documentos escribes con formato, tablas e imágenes. Lo guardas en PDF, en Word, o como página web.
+
+11
+00:01:06,867 --> 00:01:09,600
+Y siempre puedes volver a una versión anterior.
+
+12
+00:01:10,399 --> 00:01:16,342
+La red neural es la memoria de tus proyectos. Con doble clic se abren todos los que has empezado.
+
+13
+00:01:16,667 --> 00:01:21,685
+A cada uno le añades normas, habilidades, experiencia, documentos, páginas y videos.
+
+14
+00:01:23,899 --> 00:01:27,208
+Duster los consulta como referencia cuando construye.
+
+15
+00:01:28,033 --> 00:01:33,474
+En Automatizaciones hay sistemas ya hechos. Eliges uno, le pones nombre, y se abre.
+
+16
+00:01:34,199 --> 00:01:40,589
+En el de facturación registras clientes y productos, y haces facturas numeradas, con su impuesto y su descuento.
+
+17
+00:01:41,266 --> 00:01:43,474
+Y la imprimes, o la envías por WhatsApp.
+
+18
+00:01:44,566 --> 00:01:50,550
+En el de contabilidad, cada venta y cada gasto crean su asiento, y el balance general está siempre al día.
+
+19
+00:01:52,266 --> 00:01:56,550
+El chatbot de WhatsApp contesta a tus clientes con lo que sabe de tu negocio.
+
+20
+00:01:57,166 --> 00:02:03,869
+Cuando no sabe algo, no lo inventa: te pasa la conversación. Se conecta por la vía oficial de WhatsApp para negocios.
+
+21
+00:02:04,566 --> 00:02:11,423
+El monitor vigila tu equipo: procesador, memoria, discos, errores y servicios. Y te dice qué conviene atender.
+
+22
+00:02:12,133 --> 00:02:17,219
+También hay vigilancias listas para activar: un disco, una página, o los equipos de tu red.
+
+23
+00:02:17,533 --> 00:02:20,570
+O armas tu propia automatización uniendo piezas.
+
+24
+00:02:20,900 --> 00:02:24,405
+Pruebas el recorrido, y ves cómo avanza de un paso a otro.
+
+25
+00:02:28,800 --> 00:02:34,329
+Diseñas páginas web con animaciones, las editas a la vista, y las dejas listas para publicar.
+
+26
+00:02:37,300 --> 00:02:42,309
+También creas la intro de tu marca. Eliges una plantilla y escribes el nombre.
+
+27
+00:02:43,033 --> 00:02:46,043
+La animación y la música se componen al momento.
+
+28
+00:02:49,733 --> 00:02:56,709
+Antes de entregar, simulas la aplicación. Tu APK se instala en un teléfono virtual, se abre, se usa y se comprueba.
+
+29
+00:03:02,433 --> 00:03:04,356
+Y lo pruebas tú, con el ratón.
+
+30
+00:03:06,266 --> 00:03:12,003
+El programa de Windows se prueba en un Windows aislado: que instale, que responda, y que no deje restos.
+
+31
+00:03:17,300 --> 00:03:23,962
+En Leyes y certificaciones eliges las normas que Duster cumple al programar. Ya vienen dos normas ISO.
+
+32
+00:03:24,267 --> 00:03:26,807
+Y agregas las que tu proyecto necesite.
+
+33
+00:03:31,766 --> 00:03:36,649
+Y auditas cada proyecto, para corregir las fallas de seguridad antes de entregarlo.
+
+34
+00:03:38,400 --> 00:03:41,839
+Duster Rush. Primero claridad, después velocidad.
